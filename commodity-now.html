@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Commodity Now — Delivered in under an hour | Commodity</title>
+<meta name="description" content="Commodity Now: your favorite scents delivered in under an hour, at the same price as the shelf. Powered by GoPuff + DoorDash." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="assets/f-milk.png" />
+</head>
+<body>
+
+<div class="announce">
+  <span class="bolt">⚡</span> <b>Now delivering in under 1 hour in New York</b> — powered by GoPuff + DoorDash. <a href="#now">Check your address →</a>
+</div>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="index.html"><span class="wordmark">COMMODITY</span></a>
+    <div class="nav-links">
+      <a href="index.html#shop">Shop all</a>
+      <a href="index.html#shop">Scent Space</a>
+      <a href="index.html#shop">Editions</a>
+      <a href="index.html#shop">Discovery Kits</a>
+      <a href="commodity-now.html" style="color:#ffd76e">Commodity Now</a>
+    </div>
+    <div class="nav-right">
+      <a class="hide-sm" href="#">Gifts &amp; Sets</a>
+      <a class="hide-sm" href="#">Rewards</a>
+      <button class="hamburger" onclick="openMenu()" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      <a href="checkout.html" class="cart-pill" onclick="event.preventDefault();openCart()">Cart <span class="cart-count" id="cartCount">2</span></a>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="now-hero" id="now">
+  <div class="wrap grid">
+    <div>
+      <div class="kick">⚡ On-demand</div>
+      <div class="eyebrow">Commodity Now</div>
+      <h1 class="serif">Try it first. Gift it today.</h1>
+      <div class="facts">
+        <div><span class="k">Format</span> 2ml samples, Discovery Kits &amp; 10ml travel — the same trial sizes as our kits</div>
+        <div><span class="k">Speed</span> Under 60 minutes to your door</div>
+        <div><span class="k">Price</span> Same price as the shelf — no markup</div>
+        <div><span class="k">Coverage</span> New York metro · more cities soon</div>
+      </div>
+      <div class="chips-row retailer-chips">
+        <span class="chip"><img class="logo" src="assets/gopuff-icon.png" alt="GoPuff" /> Gopuff</span>
+        <span class="chip"><img class="logo" src="assets/doordash-icon.svg" alt="DoorDash" /> DoorDash</span>
+        <span class="delivery-badge"><span class="bolt">⚡</span> Under 1 hr</span>
+      </div>
+    </div>
+    <div class="now-visual">
+      <div class="float-badge"><span class="bolt">⚡</span> ~52 min near you</div>
+      <img src="assets/f-milk.png" alt="Commodity fragrance available on demand" />
+    </div>
+  </div>
+</section>
+
+<!-- ADDRESS BAR -->
+<div class="now-addrbar">
+  <div class="wrap inner">
+    <span class="lbl">Deliver to</span>
+    <div class="field">
+      <span aria-hidden="true">📍</span>
+      <input id="nowAddr" type="text" placeholder="Enter your address — e.g. 604 Broadway, New York, NY" />
+      <button class="btn btn-dark" onclick="nowCheck()">Check availability</button>
+    </div>
+    <span class="now-addr-state" id="nowAddrState"><span>✓</span> In your zone · delivered in ~52 min</span>
+  </div>
+</div>
+
+<!-- GRID -->
+<section class="now-section">
+  <div class="wrap">
+    <div class="now-gridwrap show" id="nowGridWrap">
+      <div class="now-grid" id="nowGrid"><!-- injected by app.js --></div>
+      <div class="now-disclaimer">
+        Products and pricing shown reflect live GoPuff / DoorDash inventory near you. Small-format, delivery-only sizes — your order still lands in Commodity's account like any other.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- reassurance band -->
+<section class="how" style="padding:70px 0">
+  <div class="wrap">
+    <div class="eyebrow">Why Commodity Now</div>
+    <h2 class="serif" style="font-size:clamp(28px,3.4vw,42px);margin-top:12px;max-width:640px">A $155 bottle is a considered purchase. A $5 sample isn't.</h2>
+    <div class="steps now-steps-3">
+      <div class="step"><div class="icon">🧪</div><h3>Trial, not impulse</h3><p>Commodity's catalogue is already built around sampling. One-hour delivery just makes the trial same-day instead of a week away.</p></div>
+      <div class="step"><div class="icon">🎁</div><h3>The gifting occasion</h3><p>Someone needs a gift today, not in 3 days. A Discovery Kit or 2ml sample, gift-messaged, at their door in under an hour.</p></div>
+      <div class="step"><div class="icon">📦</div><h3>No new ops</h3><p>GoPuff + DoorDash act as the delivery 3PL. No warehouse changes, no new fleet.</p></div>
+    </div>
+    <div class="assurance">
+      <span><span class="tick">✓</span> Order &amp; customer record stay with Commodity</span>
+      <span><span class="tick">✓</span> Same Shopify checkout &amp; account</span>
+      <span><span class="tick">✓</span> Go live in 2–3 weeks</span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="top">
+      <div class="updates">
+        <h3 class="serif">Don't miss out on Commodity updates.</h3>
+        <div class="toggle"><button class="btn btn-white">Email</button><button class="btn btn-outline" style="color:#fff">SMS</button></div>
+        <div class="subscribe"><input placeholder="Enter Your Email." /><button>›</button></div>
+      </div>
+      <div><div class="colhead">Support</div><ul><li><a href="#">Track your order</a></li><li><a href="#">Help center</a></li><li><a href="#">FAQs</a></li></ul></div>
+      <div><div class="colhead">About</div><ul><li><a href="#">Our story</a></li><li><a href="#">Reviews</a></li></ul></div>
+      <div><div class="colhead">Commodity Now</div><ul><li><a href="commodity-now.html">Check availability</a></li><li><a href="index.html#onehour">How it works</a></li><li><a href="#">Delivery zones</a></li></ul></div>
+      <div><div class="colhead">Legal</div><ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+    </div>
+    <div class="base"><span>© 2026 Commodity</span><span>Commodity Now · one-hour delivery powered by Vesper Commerce · GoPuff + DoorDash</span></div>
+  </div>
+</footer>
+
+<div class="demo-ribbon"><span class="bolt">⚡</span> Vesper Commerce demo · 1-hour delivery concept</div>
+
+<script src="app.js"></script>
+</body>
+</html>
